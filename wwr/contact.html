@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Rafting & Smiling</title>
+    <meta name="description" content="I will represent a fictional white water rafting website especificaly the Contact Us section which will contain contact information details for the company, also it will contain a place to send us any inquiry the user has ">
+    <meta name="author" content="Nicolas Lopez">
+    <link rel="stylesheet" href="styles/rafting.css">
+</head>
+
+<body>
+    <header>
+        <img src="images/wwr.png" alt="Rafting logo">
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="trips.html">Trips</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+    <main>
+        <div class="company-header">
+        <h1>Rafting & Smiling</h1>
+        <p>Av. 16 de Julio</p>
+        <p>Cochabamba, Bolivia</p>
+        <p>+591 76370806</p>
+        <p>info@estecorreoesfalso.com</p>
+        </div>
+        <div class="contact-grid">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3835.128353896774!2d-67.6235578!3d-16.006832499999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x915f9c56c0ad5205%3A0x9d46e3add2ce87db!2sAwa%20Rafting!5e0!3m2!1ses!2sbo!4v1795903760069!5m2!1ses!2sbo" width="600" height="450" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        <form>
+            <fieldset>
+             <div class="form-row">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" placeholder="John Constantine" required>
+            </div>
+            <div class="form-row">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="none@none.com" required>
+            </div>
+            </fieldset>
+            <fieldset>
+            <div class="purpose-row">
+                <p>Message purpose</p>
+                <div class="purpose-options">
+                    <label for="purspose-general"> <input type="radio" id="purspose-general" name="purpose" value="general" required>General Inquiry</label>
+                    <label for="purspose-reservation"> <input type="radio" id="purspose-reservation" name="purpose" value="reservation">Reservation Question</label>
+                    <label for="purspose-website"> <input type="radio" id="purspose-website" name="purpose" value="website">Website Suggestion</label>
+                </div>
+            </div>
+            <div class="form-stack">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="3" placeholder="Type here" required></textarea>
+            </div>
+            <div class="checkbox-row">
+                <input type="checkbox" id="subscribe" name="subscribe">
+                <label for="subscribe">Please subscribe me to the monthly newsletter</label>
+            </div>
+            </fieldset>
+            <button type="submit">Get in Touch</button>
+        </form>
+        </div>
+        <section class="employees">
+            <h2>We Are Here to Serve You!</h2>
+            <figure>
+                <img src="images/ricardo-smiling.jpg" alt="Raft Guide">
+                <figcaption>Raft Guide - Ricardo</figcaption>
+            </figure>
+            <figure>
+                <img src="images/grace.jpg" alt="Trip Leader">
+                <figcaption>Trip Leader - Grace</figcaption>
+            </figure>
+            <figure>
+                <img src="images/john.jpg" alt="Safety Rafter">
+                <figcaption>Safety Rafter - John</figcaption>
+            </figure>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 &#10022; Rafting & Smiling &#10022; Nicolas Lopez</p>
+        <nav class="socialmedia">
+            <a href="https://www.facebook.com/">
+                <img src="images/facebook.svg" alt="Facebook Logo">
+            </a>
+            <a href="https://www.youtube.com/">
+                <img src="images/youtube.svg" alt="Youtube Logo">
+            </a>
+            <a href="https://www.instagram.com/">
+                <img src="images/instagram.svg" alt="Instagram Logo">
+            </a>
+        </nav>
+    </footer>
+</body>
+
+</html>

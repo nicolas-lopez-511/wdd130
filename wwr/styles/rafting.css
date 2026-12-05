@@ -1,7 +1,7 @@
 :root {
     --primary-color: #fff;
     --secondary-color: #4a5568;
-    --accent1-color: #007ACC;
+    --accent1-color: #0066AA;
     --accent2-color: #1C2526;
     --heading-font: "Oswald", sans-serif;
     --body-font: "Open Sans", sans-serif;
@@ -75,7 +75,7 @@ h2 {
     font-family: var(--heading-font);
 }
 
-h1 {
+.hero h1 {
     position: absolute;
     top: 20px;
     width: 100%;
@@ -158,6 +158,324 @@ h1 {
     font-size: 0.85rem;
     font-weight: bold;
     color: var(--secondary-color);
+}
+.company-header {
+    text-align: center;
+    margin: 24px 0;
+}
+
+.company-header h1 {
+    color: var(--accent2-color);
+    margin-bottom: 8px;
+}
+.company-header p {
+    margin: 2px 0;
+    font-weight: 600;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    align-items: start;
+    margin: 24px 0;
+}
+.contact-grid iframe {
+    width: 100%;
+    height: 360px;
+    border: 1px solid #ccc;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+fieldset {
+    border: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.form-row {
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    align-items: center;
+    gap: 8px;
+}
+
+.purpose-row {
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    align-items: start;
+    gap: 8px;
+}
+.purpose-options {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.purpose-options label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+.form-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.form-row input, .form-stack textarea {
+    padding: 8px;
+    border: 1px solid #777;
+    border-radius: 4px;
+    font-family: var(--body-font);
+    font-size: 0.95rem;
+}
+.checkbox-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;   
+    font-size: 0.9rem;
+}
+form button {
+    padding: 10px;
+    background-color: var(--accent1-color);
+    color: var(--primary-color);
+    font-family: var(--heading-font);
+    font-size: 1.1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.employees {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin: 24px 0;
+    padding: 16px;
+    border: 1px solid #777;
+    background-color: var(--primary-color);
+}
+.employees h2 {
+    grid-column: 1 / -1;
+    text-align:  center;
+    margin-bottom: 8px;
+}
+.employees figure {
+    margin: 0;
+    text-align: center;
+}
+.employees img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+.employees figcaption {
+    margin-top: 8px;
+    font-size: 0.95rem;
+    font-weight: bold;
+    color: var(--accent1-color);
+}
+form button:hover {
+    background-color: var(--secondary-color);
+}
+.cta-banner {
+    text-align: center;
+    margin: 24px 0;
+    padding: 24px 16px;
+    background-color: #f4f4f4;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.cta-banner h2 {
+    color: var(--accent1-color);
+    margin-bottom: 8px;
+}
+
+.cta-banner p {
+    margin-bottom: 16px;
+}
+
+.cta-button {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: var(--accent1-color);
+    color: var(--primary-color);
+    font-family: var(--heading-font);
+    font-size: 1.1rem;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: var(--secondary-color);
+}
+
+.home-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin: 24px 0;
+}
+
+.grid-card {
+    padding: 16px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background-color: var(--primary-color);
+    text-align: center;
+}
+
+.grid-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-bottom: 12px;
+}
+
+.grid-card h3 {
+    font-family: var(--heading-font);
+    color: var(--accent1-color);
+    margin-bottom: 8px;
+}
+
+.newsletter {
+    margin: 24px 0;
+    padding: 24px 16px;
+    border: 1px solid #777;
+    border-radius: 4px;
+    background-color: #f4f4f4;
+    text-align: center;
+}
+
+.newsletter h2 {
+    color: var(--accent2-color);
+    margin-bottom: 8px;
+}
+
+.newsletter p {
+    margin-bottom: 16px;
+}
+
+.newsletter-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr auto;
+    gap: 12px;
+    align-items: end;
+    text-align: left;
+}
+
+.newsletter-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.newsletter-field label {
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.newsletter-field input {
+    padding: 10px;
+    border: 1px solid #777;
+    border-radius: 4px;
+    font-family: var(--body-font);
+    font-size: 0.95rem;
+}
+
+.newsletter-form button {
+    padding: 10px 20px;
+}
+
+.trips-header {
+    text-align: center;
+    margin: 24px 0;
+    padding: 24px 16px;
+    background-color: #f4f4f4;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.trips-header h1 {
+    color: var(--accent1-color);
+    margin-bottom: 8px;
+}
+
+.trips-header p {
+    margin-bottom: 16px;
+}
+
+.trips-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin: 24px 0;
+}
+
+.trip-card {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 16px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background-color: var(--primary-color);
+}
+
+.trip-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-bottom: 4px;
+}
+
+.trip-card h2 {
+    color: var(--accent1-color);
+    font-size: 1.3rem;
+}
+
+.trips-table-section {
+    margin: 24px 0;
+}
+
+.trips-table-section h2 {
+    text-align: center;
+    background-color: var(--accent1-color);
+    color: var(--primary-color);
+    padding: 12px;
+    margin-bottom: 12px;
+}
+
+.trips-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.trips-table th,
+.trips-table td {
+    padding: 12px;
+    border: 1px solid #ccc;
+}
+
+.trips-table th {
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    font-family: var(--heading-font);
+}
+
+.trips-table tbody tr:nth-child(even) {
+    background-color: #f4f4f4;
 }
 
 footer {
